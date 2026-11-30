@@ -26,18 +26,18 @@
 - Footer.
 - Адаптивная вёрстка своих страниц и компонентов под мобильные, планшетные и десктопные экраны.
 
-<img src="./screenshots/TABLET.png" alt="Планшетная версия, меню закрыто" width="250">
-<img src="./screenshots/TABLET-open.png" alt="Планшетная версия, бургер-меню открыто" width="250">
+<img src="./screenshots/TABLET.png" alt="Планшетная версия, меню закрыто" width="400">
+<img src="./screenshots/TABLET-open.png" alt="Планшетная версия, бургер-меню открыто" width="400">
 
 *Планшетная версия: Header с бургер-меню (закрыто и открыто).*
 
-<img src="./screenshots/Not-found.png" alt="Страница 404" width="400">
+<img src="./screenshots/Not-found.png" alt="Страница 404" width="600">
 
 *Страница 404 для несуществующего адреса.*
 
-<img src="./screenshots/ABOUT-1.png" alt="About Us, верх страницы" width="300">
-<img src="./screenshots/ABOUT-2.png" alt="About Us, середина страницы" width="300">
-<img src="./screenshots/ABOUT-3.png" alt="About Us, низ страницы с Footer" width="300">
+<img src="./screenshots/ABOUT-1.png" alt="About Us, верх страницы" width="600">
+<img src="./screenshots/ABOUT-2.png" alt="About Us, середина страницы" width="600">
+<img src="./screenshots/ABOUT-3.png" alt="About Us, низ страницы с Footer" width="600">
 
 *Страница About Us целиком: верх, середина и низ с Footer.*
 
