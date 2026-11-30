@@ -9,10 +9,18 @@
 body {
     margin: 0;
     min-height: 100vh;
+    display: flex;
+    flex-direction: column;
     background: var(--color-cream);
     color: var(--color-green-dark-text);
     font-family: var(--font-main);
     line-height: 1.5;
+}
+
+#app {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
 }
 
 h1,
@@ -23,5 +31,45 @@ p {
 }
 
 main {
+    flex: 1;
     padding: 24px 16px;
+}
+
+/* Background for Shop, Cart and NotFound pages */
+
+body:has(.shop)::before,
+body:has(.cart)::before,
+body:has(.not-found)::before {
+    content: '';
+    position: fixed;
+    inset: -10px;
+    z-index: -2;
+    background: url('/images/bg-shop-cart.jpg') center / cover no-repeat;
+    filter: blur(5px);
+}
+
+body:has(.shop)::after,
+body:has(.cart)::after,
+body:has(.not-found)::after {
+    content: '';
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(
+            rgba(255, 248, 235, 0.62),
+            rgba(255, 248, 235, 0.72)
+    );
+}
+
+/* Mobile */
+
+@media (max-width: 700px) {
+    body:has(.shop)::before,
+    body:has(.cart)::before,
+    body:has(.not-found)::before,
+    body:has(.shop)::after,
+    body:has(.cart)::after,
+    body:has(.not-found)::after {
+        display: none;
+    }
 }
